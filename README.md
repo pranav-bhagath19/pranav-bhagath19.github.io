@@ -17,6 +17,7 @@ portfolio.html          # Main portfolio file (single-page website)
 README.md              # This file
 ```
 
+
 ## 🚀 Quick Start
 
 1. **Open the file**: Simply open `portfolio.html` in any web browser
